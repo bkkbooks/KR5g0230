@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0230/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5g0230/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上紫微中天七元真經
+  date: '2015-08-29 03:00:29.319223'
+  source:
+    repository: kanripo
+    path: KR5g0230
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0230_000-CK-KZ.yaml, hash: 'sha256:6c0706c13026315fbe5cf1370ac48eec728be9631960a9001d17048d2874ce17'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0230_000-CK-KZ.markers.yaml, hash: 'sha256:a8813b4ef1a26a927df25d4a28e37c995fc49979ac074fbf76aa615ae93a8684'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0230_CK-KZ_01p084b
+    span:
+    - body
+    - 0
+    - 582
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:9086da58850e60a73280c880be87ba1c3b67764b0b315bda82d1fbdae7acd59a

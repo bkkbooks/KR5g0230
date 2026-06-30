@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5g0230/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5g0230/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上紫微中天七元真經
+  date: '2015-08-29 03:00:29.319223'
+  source:
+    repository: kanripo
+    path: KR5g0230
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0230_000-HFL.yaml, hash: 'sha256:82236be7a320a75a9adab795f9d3bccc24cb732b5f64de0c917adb6149d08cde'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0230_000-HFL.markers.yaml, hash: 'sha256:aef47e7e135516e1e7229a83f1a1536c875fbdd2800d9e8445ec5e13095880eb'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0230_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 602
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:ef49f2225d06c421605d1cc9fca99606f7d3af36dd189afe016d7ebbd92ca528
